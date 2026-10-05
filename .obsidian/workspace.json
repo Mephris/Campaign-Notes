@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "+/Starferer - playtest.md",
+                "file": "+/Home.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Starferer - playtest"
+              "title": "Home"
             }
           },
           {
@@ -246,7 +246,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "+/Starferer - playtest.md",
+                "file": "+/Home.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -290,7 +290,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "776715663adde4e5",
+  "active": "7d94909b0d4d7089",
   "lastOpenFiles": [
     "99 - Miscancelous/99 - Assets/Pasted image 20261002201755.png",
     "30 - The Census/Ancestries (Species & Races)/Ancestries (Species & Races).md",
