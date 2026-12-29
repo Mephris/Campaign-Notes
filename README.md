@@ -16,12 +16,6 @@ If you are visiting for the first time, start here. These are the narrative foun
 | [III. Age of Miracles](00%20-%20Cosmology%20%28Ages%2C%20Foundation%29/01%20-%20Timeline%20%28Ages%29/3%20-%20Age%20of%20Miracles%20-%20Life%20%26%20Ambition.md) | Life and Ambition, their journeys and the consequences of their desires. |
 | [IV. Age of Fate & Hope](00%20-%20Cosmology%20%28Ages%2C%20Foundation%29/01%20-%20Timeline%20%28Ages%29/4%20-%20Age%20of%20Fate%20%26%20Hope.md) | The current Age, where the players' stories take place. *(Work in progress.)* |
 
-### Selected narrative pieces
-
-- **[Birth of Ambition](00%20-%20Cosmology%20%28Ages%2C%20Foundation%29/01%20-%20Timeline%20%28Ages%29/3%20-%20Age%20of%20Miracles%20-%20Life%20%26%20Ambition.md#birth-of-ambition)** — An Aspect seeks a place among its peers through the things it acquires.
-- **[Puzzle of Silent Graves](00%20-%20Cosmology%20%28Ages%2C%20Foundation%29/01%20-%20Timeline%20%28Ages%29/3%20-%20Age%20of%20Miracles%20-%20Life%20%26%20Ambition.md#puzzle-of-silent-graves)** — Ambition follows a trail of familiar objects through a plague-stricken village.
-- **[The Visage of Meliane Vocar](20%20-%20The%20Atlas/Covenant%20of%20Vocar/Figures%20of%20Vocare/Vocare%20Royal%20Family/The%20Visage%20of%20Meliane%20Vocar.md)** — A princess's death, a porcelain reconstruction and the mystery of her identity.
-
 ## Explore the world
 
 | Section | Contents |
