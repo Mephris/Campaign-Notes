@@ -1,13 +1,14 @@
 > [!quote] Visage of Meliane Vocar showcase stand in Grand Royal Theatre
 > For you taken from us too early
-> Even those that envied her reputation loved her craft. 
-> 
+> Who's art was beloved even by those who envied her. 
+
 
 ![[Melian Lune (Devian.xiaofanchuanart).png]]
 > *The soft silver of the moon fell onto pristine white marble of the laboratory floor, crooked by the blue of the mana crystals. In the middle, half of a man, the other devoured by the crystalline growths that cracked sickeningly with each frantic move, in the seat before him... a [[Doll]] of pure white porcelain, the hair of purest silk strands and the inside a blue hue of the rooms crystals. He would bring her back... even if it cost his family legacy.*
 
 ## Visage of Meliane Vocar
-The remembrance of a tragically murdered princess of the [[Vocar]] family. A year after marrying a young talent of [[Lune]] family. 
+The remembrance of a princess of the [[Vocar]] family, who lived as she died, buried in her work. 
+> Shortly after marrying a young talent of [[Lune]] family. 
 
 ### Life of Meliane Vocar 
 The 4th princess of the Vocar family, widely feared by the nobility for her vengeful calm personality and capability in widely feared flesh-warping. 
@@ -41,15 +42,26 @@ It is not known if Visage of Meliane has any connection to the Fae Queen... howe
 
 #### Doll Experiment 013, The Hag Doll
 The act of crafting the visage does not make sense whenever put into time frame, the doll being found days after release of the official Doll technology by the Lune family. 
-However people are smarter then to pry into it. 
 
-The crystalized corpse of the princess shortly after its burial was dug out by none other then her husband, under direct orders of an Lune Magus. To take flesh for an experiment of revival, the flesh was turned and sculpted into the inner mechanisms and magic machinery of the doll, while the outer shell was made of a spell resistant porcelain. The appearance was made using Meliane's research to the appearance of the Fae Queen. 
+People are however smarter then to pry into settlings of the Lune. 
 
-While the doll was made, Lune warriors has managed to capture a fleeting soul of a long running rampant hag. The spells on the shell were strict as with any doll, the soul of a hag was surprisingly plaint to the modifications. 
+The princesses grave was uncovered shortly after her burial by none other then her husband, who followed direct orders of an Lune Magus. 
 
-The process was going well, until night of death of Meliane's husband. Who sealed the laboratory in order to finish the work with his wife's soul instead. 
+What started as a futile experiment in reviving a Magic disease consumed corpse, turned to further sculpting into crystaline flesh. Changing the inside of the body into inner mechanisms and glyphs used later in [[Doll]] technology. 
+The outer shell was made of a spell resistant porcelain by the best artisan within the Vocare Covenant, with the form itself being based on the Meliane's own research to the original appearance of the Fae Queen. 
 
-*It is only theorized what happened inside, for what public doesn't know is that the laboratory once opened.* Had a kneeling crysalized corpse of the lone scientist surrounded by soft necromantic energies, a doll with clear memories of Meliane Vocar, parts such as life-like hair, organic nails, tongue and internal organs, predatory sharp teeth akin to the hags, as well as a missing Hag Soul. 
+Meanwhile, at far border of the Covenant, a soul of a rampant hag was captured. At first the researchers argued to the usage of monster soul within an Experiment, however after the soul proved, against all expectations, easy to modify, the soul became the intended soul of the [[Doll]] after being made compliant.
+
+As the experiment was coming to an end, an argument could be heard in the office of the Lune Magus, the very next day the research team found the room sealed with intricate crystal formations. 
+
+Inside, the once pale room glittered in blue, with soft like snow crystaline formations that cracked under their feet. 
+
+Before the research team was the kneeling crystaline corpse showing uncanny similiarity to Meliane's husband, who's journal later revealed he planned to use his wife's soul instead of the foreplanned hag soul. Before the corpse, was the Experiment 013, alive, more so then it was planned.
+
+The investigation reports speak of necrotic energies of resurrection ritual, theorized to be attempt of Meliane's ressurection. 
+A doll possesing clear memories of Meliane Vocar, with her body parts turned almost life like, hair-silks turned heavies, nails regrowing after removal, blue soft tongue where one wasnt carved, and the dull teeth of the doll turning to the hag sharp. With the hag soul crystal found empty next to the doll. 
+
+What trully happened behind the sealed doors is unknown, however the visage was quickly given away by the [[Lune]] 
 
 ### Mysteries
 After showcase of the Visage, many accidental or coincedental things keep on happening. 

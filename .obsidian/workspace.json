@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Update.md",
+                "file": "+/Home.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Update"
+              "title": "Home"
             }
           },
           {
@@ -97,12 +100,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "+/Consequences of Grael & Tuatha.md",
+                "file": "+/Home.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Consequences of Grael & Tuatha"
+              "title": "Home"
             }
           },
           {
@@ -147,8 +150,7 @@
               "title": "Horror Survival campaign"
             }
           }
-        ],
-        "currentTab": 6
+        ]
       }
     ],
     "direction": "vertical"
@@ -274,7 +276,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "+/Consequences of Grael & Tuatha.md",
+                "file": "+/Home.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -318,11 +320,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a81db0bed8efd231",
+  "active": "187589304be2505a",
   "lastOpenFiles": [
-    "+/\"Heavenly-Demonic bodies\".md",
-    "+/Consequences of Grael & Tuatha.md",
+    "20 - The Atlas/Covenant of Vocar/Lune Magocracy.md",
+    "50 - Lexicon/Wine of Time.md",
+    "99 - Miscancelous/Artstyle.md",
+    "Update.md",
+    "+/Ghoul.md",
     "+/Home.md",
+    "+/Consequences of Grael & Tuatha.md",
+    "+/\"Heavenly-Demonic bodies\".md",
     "99 - Miscancelous/99 - Assets/Pasted image 20261002201755.png",
     "30 - The Census/Ancestries (Species & Races)/Ancestries (Species & Races).md",
     "30 - The Census/Lineage/Lineage.md",
@@ -333,8 +340,6 @@
     "20 - The Atlas/20 - The Atlas.md",
     "00 - Cosmology (Ages, Foundation)/00 - Cosmology (Ages, Foundation).md",
     "60 - Mechanics & Specifics/60 - Mechanics & Specifics.md",
-    "+/Ghoul.md",
-    "Update.md",
     "+/DND Spell or Mechanic - Compel Memory.md",
     "+/Horror Survival campaign.md",
     "The Valleya.md",
@@ -348,12 +353,9 @@
     "00 - Cosmology (Ages, Foundation)/01 - Timeline (Ages)/2 - Age of Knowledge - Conflict and Empathy.md",
     "00 - Cosmology (Ages, Foundation)/01 - Timeline (Ages)/3 - Age of Miracles - Life & Ambition.md",
     "30 - The Census/Ancestries (Species & Races)/Star-Born/Devils(placeholder).md",
-    "00 - Cosmology (Ages, Foundation)/01 - Timeline (Ages)/1 - Age of Creation - Wildern & Beauty.md",
     "00 - Cosmology (Ages, Foundation)/02 - Notes/Zenith Age of Creation.canvas",
     "00 - Cosmology (Ages, Foundation)/03 - Cosmology Graph.canvas",
     "00 - Cosmology (Ages, Foundation)/01 - Timeline (Ages)/Zenith_Age_of_Creation.canvas",
-    "10 - The Supernal/12 - Aspects/Aspect of Tuatha/Beauty.md",
-    "10 - The Supernal/12 - Aspects/Aspect of Mortal/Aspect of Mortal.md",
     "20 - The Atlas/Desert Dogma of Tyrian/Desert Symbols",
     "20 - The Atlas/Covenant of Vocar/Figures of Vocare/Vocare Royal Family",
     "20 - The Atlas/Covenant of Vocar/Figures of Vocare",
